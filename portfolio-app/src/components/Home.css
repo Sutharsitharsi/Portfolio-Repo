@@ -1,0 +1,53 @@
+.home {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 100px;
+  background-color: #F9FAFB; /* light gray background */
+  
+}
+
+.intro {
+  max-width: 50%;
+}
+
+.intro h1 {
+  font-size: 36px;
+  font-weight: bold;
+  color: #1E3A8A; /* navy blue */
+}
+
+.intro h3 {
+  font-size: 22px;
+  margin: 10px 0;
+  color: #1E3A8A; /* teal */
+}
+
+.intro p {
+  font-size: 16px;
+  color: #374151; /* dark gray */
+  margin-bottom: 20px;
+}
+
+.btn {
+  background: #0077b5; /* teal */
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background: #005f87; /* darker teal */
+}
+
+.profile-pic img {
+  width: 300px;
+  height: 300px;
+  border-radius: 150px;
+  object-fit: cover;
+  border: 2px solid #1E3A8A; /* navy border */
+  
+}
